@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movies App</title>
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+<header class="fixed-top d-flex justify-content-between align-items-center px-5 py-3">
+  <a href="#home" class="logo d-flex align-items-center fw-semibold text-decoration-none fs-5 ps-5">
+    <i class=" fa-solid fa-film me-2 " style="color:#fa1216;" ></i> Movies </a>
+  <div id="menu-icon" class="d-lg-none"><i class="fa-solid fa-bars"></i></div>
+  <ul class="navbar d-none d-lg-flex gap-5 mb-0">
+    <li><a class="home-active fw-medium text-decoration-none" href="#home">Home</a></li>
+    <li><a class="text-#fa1216 text-decoration-none " href="#movies">Movies</a></li>
+    <li><a class="text-#fa1216 text-decoration-none" href="#coming soon">Coming Soon</a></li>
+    <li><a class="text-#fa1216 text-decoration-none" href="#newsletter">Newsletter</a></li>
+  </ul>
+  <a href="#" class="btn text-white rounded me-5 " style="background-color: #fa1216; ">Sign In</a>
+</header>
+    <!-- The End Of Navbar -->
+    <!-- Home -->
+ <section id="home" class="home position-relative">
+  <div class="home-text position-absolute top-50 start-0 ps-4 translate-middle-y mt-5 ms-5">
+    <span class="text-dark fw-medium text-uppercase d-block mb-2 ms-5">Marvel Universe</span>
+    <h2 class="fw-bold display-4 text-white mb-4 ms-5" style="font-size: 65px;">Spider-Man<br/>Far From Home</h2>
+    <a href="#" class="btn rounded mb-1  ms-5" style="background-color: #fa1216; color: white;">Book Now</a>
+  </div>
+</section>
+
+    <!-- Movies -->
+<section id="movies" class="movies container py-5">
+ <h2 class="heading text-uppercase fw-bold text-start " style="font-size: 18px; margin-left: 165px;">Opening this Week</h2>
+ 
+ <div class="row justify-content-center"><div class="col-12 col-md-10">
+  <div class="border-bottom border-danger mx-auto" style="width:90%;"></div>
+</div>
+</div>
+  <div class="row row-cols-2 row-cols-md-5 justify-content-center g-3 mt-1 w-75 mx-auto">
+    <div class="col "><div class="box-img"> <img src="img/m1.jpg" class="img-fluid rounded w-76"></div><h3 class=" tit fs-6 mt-0 mb-0">Venom</h3><span class="small">120min | Action</span></div>
+    <div class="col "><div class="box-img"><img src="img/m2.jpg" class="img-fluid rounded w-76" style="height:263px"></div><h3 class="tit fs-6 mt-0 mb-0">Dunkerk</h3><span class="small">105min | Adventure</span></div>
+    <div class="col "><div class="box-img"><img src="img/m3.jpg" class="img-fluid rounded w-76" style="height:264px"></div><h3 class="tit fs-6 mt-0 mb-0">Batman & Superman</h3><span class="small">100min | Thriller</span></div>
+    <div class="col"><div class="box-img"><img src="img/m4.jpg" class="img-fluid rounded w-76" style="height:263px"></div><h3 class="tit fs-6 mt-0 mb-0">John Wick</h3><span class="small">120min | Adventure</span></div>
+    <div class="col"><div class="box-img"><img src="img/m5.jpg" class="img-fluid rounded w-76"></div><h3 class=" tit  fs-6 mt-0 mb-0">Aquaman</h3><span class="small">130min | Action</span></div>
+    <div class="col"><div class="box-img"><img src="img/m6.jpg" class="img-fluid rounded w-76"></div><h3 class="tit  fs-6 mt-0 mb-0">Black Panther</h3><span class="small">90min | Thriller</span></div>
+    <div class="col"><div class="box-img"><img src="img/m7.jpg" class="img-fluid rounded w-76"></div><h3 class="tit  fs-6 mt-0 mb-0">Thor</h3><span class="small">130min | Action</span></div>
+    <div class="col"><div class="box-img"><img src="img/m8.png" class="img-fluid rounded w-76"></div><h3 class="tit fs-6 mt-0 mb-0">Bumblebee</h3><span class="small">100min | Thriller</span></div>
+    <div class="col"><div class="box-img"><img src="img/m9.jpg" class="img-fluid rounded w-76"></div><h3 class="tit  fs-6 mt-0 mb-0">Mortal Engines</h3><span class="small">100min | Action</span></div>
+    <div class="col"><div class="box-img"><img src="img/m10.jpg" class="img-fluid rounded w-76"></div><h3 class="tit  fs-6 mt-0 mb-0">UnderWorld Blood Wars</h3><span class="small">100min | Action</span></div>
+  </div>
+</section>
+
+<!-- Coming Soon Section -->
+<section id="coming soon" class="coming container py-5">
+ <h2 class="heading text-uppercase fw-bold text-start " style="font-size: 18px; margin-left: 165px;">Coming Soon</h2>
+ 
+ <div class="row justify-content-center"><div class="col-12 col-md-10">
+  <div class="border-bottom border-danger mx-auto" style="width:90%;"></div>
+</div>
+  </div>
+        <div class="row row-cols-2 row-cols-md-5 justify-content-center g-3 mt-1 w-75 mx-auto">
+        <div class="col"><div class="box-img"><img src="img/coming1.jpg" class="img-fluid rounded w-76"></div><h3 class="tit  fs-6 mt-0 mb-0">Joney English</h3><span class="small">80min | Comedy</span></div>
+        <div class="col"><div class="box-img"><img src="img/coming2.jpg" class="img-fluid rounded w-76"></div><h3 class="tit  fs-6 mt-0 mb-0">WarCraft</h3><span class="small">120min | Action</span></div>
+        <div class="col"><div class="box-img"><img src="img/coming3.jpg" class="img-fluid rounded w-76"></div><h3 class="tit  fs-6 mt-0 mb-0">Rampage</h3><span class="small">108min | Adventure</span></div>
+        <div class="col"><div class="box-img"><img src="img/coming4.jpg" class="img-fluid rounded w-76"></div><h3 class="tit  fs-6 mt-0 mb-0">Airon Lady</h3><span class="small">120min | Comedy</span></div>
+        <div class="col"><div class="box-img"><img src="img/coming5.jpg" class="img-fluid rounded w-76"></div><h3 class="tit  fs-6 mt-0 mb-0">Justice League</h3><span class="small">120min | Adventure</span></div>
+        <div class="col"><div class="box-img"><img src="img/coming6.jpeg" class="img-fluid rounded w-76"></div><h3 class="tit fs-6 mt-0 mb-0">Doctor Strange</h3><span class="small">120min | Adventure</span></div>
+        <div class="col"><div class="box-img"><img src="img/coming7.jpg" class="img-fluid rounded w-76"></div><h3 class="tit  fs-6 mt-0 mb-0">Captain Marvel</h3><span class="small">120min | Adventure</span></div>
+        <div class="col"><div class="box-img"><img src="img/coming8.jpg" class="img-fluid rounded w-76"></div><h3 class="tit  fs-6 mt-0 mb-0">Black Widow</h3><span class="small">90min | Action</span></div>
+        <div class="col"><div class="box-img"><img src="img/coming9.jpg" class="img-fluid rounded w-76"></div><h3 class="tit  fs-6 mt-0 mb-0">Ant Man</h3><span class="small">110min | Adventure</span></div>
+        <div class="col"><div class="box-img"><img src="img/coming10.jpg" class="img-fluid rounded w-76"></div><h3 class="tit fs-6 mt-0 mb-0">Guardians Of The Galaxy</h3><span class="small">120min | Adventure</span></div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+<section id="newsletter" class="news container py-5 text-center mt-5">
+  <h2 class="fw-semibold mb-4" style="font-size: 28px;">Subscribe To Get <br> Newsletter</h2>
+  <form class="d-flex justify-content-center bg-white p-1 rounded mx-auto" style="max-width: 450px;">
+    <input class="form-control border-0 shadow-none me-2" type="email" placeholder="Enter Email..." />
+    <input type="submit" value="Subscribe" class="btn text-white rounded" style="background-color: #fa1216;" />
+  </form>
+</section>
+
+<!-- Footer -->
+<section class="footer container d-flex flex-column flex-md-row justify-content-center align-items-center gap-5 py-5">
+  <a href="index.html" class="logo d-flex align-items-center mt-5 fw-semibold text-white text-decoration-none mb-2 mb-md-0 fs-5" style="margin-right: 320px;">
+    <i class="fa-solid fa-film me-2" style="color:#fa1216;"></i> Movies
+  </a>
+  <div class="social-icons d-flex gap-3 ">
+    <a href="#" style="color:#fa1216;"><i class="fa-brands fa-facebook"></i></a>
+    <a href="#" style="color:#fa1216;"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#" style="color:#fa1216;"><i class="fa-brands fa-twitter"></i></a>
+    <a href="#" style="color:#fa1216;"><i class="fa-brands fa-tiktok"></i></a>
+  </div>
+</section>
+
+<!-- Copyright -->
+<div class="copy text-center py-3">
+<p>&#169; <span>Web Masters</span> All Right Reserved.</p>
+</div>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
